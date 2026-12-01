@@ -1,0 +1,3 @@
+// Embeds utf8.manifest as the application manifest (ID 1, type RT_MANIFEST = 24).
+// Link with -mno-default-manifest so MinGW's built-in manifest does not compete with it.
+1 24 "utf8.manifest"

@@ -1,0 +1,6 @@
+## irace parameter space for drdp_ls (see drdp/src/ls.hpp for the meaning of each option).
+## name        switch                           type   range / values
+bms            "--bms "                         i,log  (10, 400)
+bms_frac       "--bms-frac "                    r      (0.05, 1.00)
+dumn           "--decrease-unweighted-min-n "   o      (10000, 30000, 100000, 300000)
+repair_tries   "--repair-tries "                i      (1, 4)

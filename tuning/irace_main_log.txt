@@ -1,0 +1,255 @@
+solver: <project>/drdp\bin_snap\v3e\drdp_ls.exe  seconds/run: 10  budget: 2000  parallel: 4 
+#------------------------------------------------------------------------------
+# irace: An implementation in R of (Elitist) Iterated Racing
+# Version: 4.5.1.d5507ea
+# Copyright (C) 2010-2025
+# Manuel Lopez-Ibanez     <manuel.lopez-ibanez@manchester.ac.uk>
+# Jeremie Dubois-Lacoste
+# Leslie Perez Caceres    <leslie.perez.caceres@ulb.ac.be>
+#
+# This is free software, and you are welcome to redistribute it under certain
+# conditions.  See the GNU General Public License for details. There is NO
+# WARRANTY; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+#
+# irace builds upon previous code from the race package:
+#     race: Racing methods for the selection of the best
+#     Copyright (C) 2003 Mauro Birattari
+#------------------------------------------------------------------------------
+# installed at: <local-appdata>/R/win-library/4.6/irace
+# called with: --scenario scenario.txt --max-experiments 2000 --parallel 4
+# 2026-11-27 06:23:38 PST: Reading parameter file '<project>/drdp/tuning/PARAME~1.TXT'.
+# 2026-11-27 06:23:38 PST: Initialization
+# Elitist race
+# Elitist new instances: 1
+# Elitist limit: 2
+# nbIterations: 4
+# minNbSurvival: 4
+# nbParameters: 4
+# seed: 20261127
+# confidence level: 0.95
+# budget: 2000
+# mu: 5
+# deterministic: FALSE
+
+# 2026-11-27 06:23:38 PST: Iteration 1 of 4
+# experimentsUsed: 0
+# remainingBudget: 2000
+# currentBudget: 500
+# nbConfigurations: 83
+# Markers:
+     x No test is performed.
+     c Configurations are discarded only due to capping.
+     - The test is performed and some configurations are discarded.
+     = The test is performed but no configuration is discarded.
+     ! The test is performed and configurations could be discarded but elite configurations are preserved.
+     . Alive configurations were already evaluated on this instance and nothing is discarded.
+     : All alive configurations are elite, but some need to be evaluated on this instance.
+
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+| |   Instance|      Alive|       Best|       Mean best| Exp so far|  W time|  rho|KenW|  Qvar|
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+|x|          1|         83|         46|     11227.00000|         83|00:03:42|   NA|  NA|    NA|
+|x|          2|         83|         82|     15394.50000|        166|00:03:43|+0.72|0.86|0.1317|
+|x|          3|         83|         82|     10384.00000|        249|00:03:42|+0.36|0.57|0.3732|
+|x|          4|         83|          9|     23168.50000|        332|00:03:43|-0.11|0.17|0.7348|
+|=|          5|         83|         57|     20860.20000|        415|00:03:42|+0.01|0.21|0.7387|
+|-|          6|         57|         57|     17961.50000|        498|00:03:43|-0.04|0.14|0.8464|
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+Best-so-far configuration:          57    mean value:      17961.50000
+Description of the best-so-far configuration:
+   .ID. bms bms_frac   dumn repair_tries .PARENT.
+57   57  78   0.5053 100000            1       NA
+
+# 2026-11-27 06:45:57 PST: Elite configurations (first number is the configuration ID; listed from best to worst according to the sum of ranks):
+   bms bms_frac   dumn repair_tries
+57  78   0.5053 100000            1
+9   83   0.8170 100000            4
+18 117   0.1342 100000            2
+82 181   0.8690 100000            1
+# 2026-11-27 06:45:57 PST: Iteration 2 of 4
+# experimentsUsed: 498
+# remainingBudget: 1502
+# currentBudget: 500
+# nbConfigurations: 74
+# Markers:
+     x No test is performed.
+     c Configurations are discarded only due to capping.
+     - The test is performed and some configurations are discarded.
+     = The test is performed but no configuration is discarded.
+     ! The test is performed and configurations could be discarded but elite configurations are preserved.
+     . Alive configurations were already evaluated on this instance and nothing is discarded.
+     : All alive configurations are elite, but some need to be evaluated on this instance.
+
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+| |   Instance|      Alive|       Best|       Mean best| Exp so far|  W time|  rho|KenW|  Qvar|
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+|x|          7|         74|         82|     1115.000000|         74|00:03:22|   NA|  NA|    NA|
+|x|          1|         74|         82|     6172.500000|        144|00:03:02|+0.38|0.69|0.6059|
+|x|          5|         74|         82|     8017.000000|        214|00:03:02|+0.18|0.46|0.8913|
+|x|          2|         74|         82|     10902.50000|        284|00:03:02|+0.36|0.52|0.7437|
+|-|          6|         28|         82|     9415.600000|        354|00:03:02|-0.02|0.18|0.7855|
+|=|          3|         28|         82|     7906.833333|        378|00:01:00|-0.02|0.15|0.6522|
+|=|          4|         28|        101|     15537.71429|        402|00:01:01|-0.02|0.13|0.7087|
+|=|          8|         28|        106|     15357.12500|        430|00:01:21|+0.02|0.14|0.7106|
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+Best-so-far configuration:         106    mean value:      15357.12500
+Description of the best-so-far configuration:
+    .ID. bms bms_frac   dumn repair_tries .PARENT.
+106  106  90   0.7015 100000            1       57
+
+# 2026-11-27 07:04:54 PST: Elite configurations (first number is the configuration ID; listed from best to worst according to the sum of ranks):
+    bms bms_frac   dumn repair_tries
+106  90   0.7015 100000            1
+148  74   0.7757 100000            4
+101  74   0.9369 100000            4
+96  108   0.2655 100000            1
+# 2026-11-27 07:04:54 PST: Iteration 3 of 4
+# experimentsUsed: 928
+# remainingBudget: 1072
+# currentBudget: 536
+# nbConfigurations: 63
+# Markers:
+     x No test is performed.
+     c Configurations are discarded only due to capping.
+     - The test is performed and some configurations are discarded.
+     = The test is performed but no configuration is discarded.
+     ! The test is performed and configurations could be discarded but elite configurations are preserved.
+     . Alive configurations were already evaluated on this instance and nothing is discarded.
+     : All alive configurations are elite, but some need to be evaluated on this instance.
+
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+| |   Instance|      Alive|       Best|       Mean best| Exp so far|  W time|  rho|KenW|  Qvar|
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+|x|          9|         63|         96|     1899.000000|         63|00:02:42|   NA|  NA|    NA|
+|x|          5|         63|         96|     6770.500000|        122|00:02:42|+0.07|0.53|1.0790|
+|x|          1|         63|         96|     8262.000000|        181|00:02:42|+0.30|0.53|0.7747|
+|x|          7|         63|        188|     6478.750000|        240|00:02:42|+0.20|0.40|0.8649|
+|-|          6|         24|        188|     5876.600000|        299|00:02:42|-0.04|0.17|0.8302|
+|=|          8|         24|        188|     7215.666667|        319|00:01:01|-0.03|0.14|0.8627|
+|=|          4|         24|        188|     15006.00000|        339|00:01:01|-0.09|0.07|0.9042|
+|=|          3|         24|        188|     13175.62500|        359|00:01:00|-0.07|0.06|0.7808|
+|=|          2|         24|        188|     13884.66667|        379|00:01:00|-0.06|0.06|0.7796|
+|=|         10|         24|        188|     19788.00000|        403|00:01:01|-0.05|0.06|0.7945|
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+Best-so-far configuration:         188    mean value:      19788.00000
+Description of the best-so-far configuration:
+    .ID. bms bms_frac   dumn repair_tries .PARENT.
+188  188 122   0.6363 100000            1      106
+
+# 2026-11-27 07:23:30 PST: Elite configurations (first number is the configuration ID; listed from best to worst according to the sum of ranks):
+    bms bms_frac   dumn repair_tries
+188 122   0.6363 100000            1
+148  74   0.7757 100000            4
+106  90   0.7015 100000            1
+101  74   0.9369 100000            4
+# 2026-11-27 07:23:30 PST: Iteration 4 of 4
+# experimentsUsed: 1331
+# remainingBudget: 669
+# currentBudget: 669
+# nbConfigurations: 64
+# Markers:
+     x No test is performed.
+     c Configurations are discarded only due to capping.
+     - The test is performed and some configurations are discarded.
+     = The test is performed but no configuration is discarded.
+     ! The test is performed and configurations could be discarded but elite configurations are preserved.
+     . Alive configurations were already evaluated on this instance and nothing is discarded.
+     : All alive configurations are elite, but some need to be evaluated on this instance.
+
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+| |   Instance|      Alive|       Best|       Mean best| Exp so far|  W time|  rho|KenW|  Qvar|
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+|x|         11|         64|        231|     18430.00000|         64|00:02:42|   NA|  NA|    NA|
+|x|          4|         64|        248|     39918.00000|        124|00:02:42|+0.14|0.57|0.9142|
+|x|          7|         64|        227|     27022.33333|        184|00:02:42|+0.07|0.38|0.9369|
+|x|          8|         64|        227|     23742.00000|        244|00:02:42|+0.03|0.28|0.9525|
+|=|          1|         64|        216|     21269.40000|        304|00:02:42|-0.04|0.17|1.0091|
+|=|          3|         64|        216|     17785.00000|        364|00:02:42|-0.03|0.14|0.8368|
+|=|          2|         64|        216|     18039.14286|        424|00:02:42|-0.02|0.13|0.8426|
+|=|          6|         64|        216|     16217.75000|        484|00:02:42|-0.01|0.11|0.7374|
+|=|          9|         64|        188|     14669.88889|        544|00:02:42|-0.05|0.07|0.7909|
+|=|         10|         64|        216|     20392.10000|        604|00:02:42|-0.03|0.08|0.7999|
+|=|          5|         64|        216|     19598.63636|        664|00:02:42|+0.02|0.11|0.7831|
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+Best-so-far configuration:         216    mean value:      19598.63636
+Description of the best-so-far configuration:
+    .ID. bms bms_frac   dumn repair_tries .PARENT.
+216  216  90   0.6778 100000            1      106
+
+# 2026-11-27 07:53:16 PST: Elite configurations (first number is the configuration ID; listed from best to worst according to the sum of ranks):
+    bms bms_frac   dumn repair_tries
+216  90   0.6778 100000            1
+106  90   0.7015 100000            1
+188 122   0.6363 100000            1
+148  74   0.7757 100000            4
+# 2026-11-27 07:53:16 PST: Stopped because there is not enough budget left to race more than the minimum (4).
+# You may either increase the budget or set 'minNbSurvival' to a lower value.
+# Iteration: 5
+# nbIterations: 5
+# experimentsUsed: 1995
+# timeUsed: 0
+# remainingBudget: 5
+# currentBudget: 5
+# number of elites: 4
+# nbConfigurations: 4
+# Total CPU user time: 1.01, CPU sys time: 0.7, Wall-clock time: 5378.28
+# 2026-11-27 07:53:16 PST: Starting post-selection:
+# Configurations selected: 216, 106, 188, 148, 101.
+# Pending instances: 0, 0, 0, 0, 0.
+# 2026-11-27 07:53:16 PST: seed: 20261127
+# Configurations: 5
+# Available experiments: 5
+# minSurvival: 1
+# Markers:
+     x No test is performed.
+     c Configurations are discarded only due to capping.
+     - The test is performed and some configurations are discarded.
+     = The test is performed but no configuration is discarded.
+     ! The test is performed and configurations could be discarded but elite configurations are preserved.
+     . Alive configurations were already evaluated on this instance and nothing is discarded.
+     : All alive configurations are elite, but some need to be evaluated on this instance.
+
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+| |   Instance|      Alive|       Best|       Mean best| Exp so far|  W time|  rho|KenW|  Qvar|
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+|.|          9|          5|        188|     1899.000000|          0|00:00:00|   NA|  NA|    NA|
+|.|          1|          5|        188|     6573.500000|          0|00:00:00|-1.00|0.00|1.5997|
+|.|         11|          5|        188|     10622.33333|          0|00:00:00|-0.33|0.11|1.0644|
+|.|          6|          5|        188|     8833.750000|          0|00:00:00|-0.22|0.08|0.7322|
+|.|          3|          5|        188|     7139.600000|          0|00:00:00|-0.17|0.07|0.5593|
+|.|          8|          5|        188|     8268.166667|          0|00:00:00|-0.03|0.14|0.5427|
+|.|          5|          5|        188|     8751.714286|          0|00:00:00|+0.01|0.16|0.5322|
+|.|          7|          5|        188|     7797.125000|          0|00:00:00|+0.01|0.13|0.5600|
+|.|         10|          5|        188|     15032.77778|          0|00:00:00|-0.01|0.10|0.6227|
+|.|          4|          5|        188|     19704.30000|          0|00:00:00|-0.05|0.05|0.6773|
+|.|          2|          5|        188|     19690.90909|          0|00:00:00|-0.08|0.02|0.7122|
+|=|         12|          5|        216|     18080.75000|          5|00:00:20|-0.06|0.03|0.7050|
++-+-----------+-----------+-----------+----------------+-----------+--------+-----+----+------+
+Best-so-far configuration:         216    mean value:      18080.75000
+Description of the best-so-far configuration:
+    .ID. bms bms_frac   dumn repair_tries .PARENT.
+216  216  90   0.6778 100000            1      106
+
+# 2026-11-27 07:53:36 PST: Elite configurations (first number is the configuration ID; listed from best to worst according to the sum of ranks):
+    bms bms_frac   dumn repair_tries
+216  90   0.6778 100000            1
+188 122   0.6363 100000            1
+106  90   0.7015 100000            1
+101  74   0.9369 100000            4
+# Total CPU user time: 1.04, CPU sys time: 0.7, Wall-clock time: 5398.47
+# Best configurations (first number is the configuration ID; listed from best to worst according to the sum of ranks):
+    bms bms_frac   dumn repair_tries
+216  90   0.6778 100000            1
+188 122   0.6363 100000            1
+106  90   0.7015 100000            1
+101  74   0.9369 100000            4
+# Best configurations as commandlines (first number is the configuration ID; listed from best to worst according to the sum of ranks):
+216 --bms 90 --bms-frac 0.6778 --decrease-unweighted-min-n 100000 --repair-tries 1
+188 --bms 122 --bms-frac 0.6363 --decrease-unweighted-min-n 100000 --repair-tries 1
+106 --bms 90 --bms-frac 0.7015 --decrease-unweighted-min-n 100000 --repair-tries 1
+101 --bms 74 --bms-frac 0.9369 --decrease-unweighted-min-n 100000 --repair-tries 4
+
+
+# Testing of elite configurations: 1 
+# Testing iteration configurations: FALSE 
+# 2026-11-27 07:53:36 PST: No test instances, skip testing

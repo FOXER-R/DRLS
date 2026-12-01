@@ -1,0 +1,26 @@
+## irace scenario for drdp_ls. Run it with run_irace.R from this folder, which sets
+## DRDP_LS_EXE (solver), DRDP_TUNE_TIME (seconds per run) and the budget.
+##
+## Training instances (train_instances.txt) are generated with gen_graphs.py --seed 101 and
+## are disjoint from every test set (HB, Big, SNAP, synthetic --seed 1), so the tuned values
+## are not fitted to the instances used for the comparisons.
+
+parameterFile <- "parameters.txt"
+trainInstancesFile <- "train_instances.txt"
+execDir <- "exec"
+logFile <- "irace.Rdata"  # relative to execDir
+seed <- 20261127
+deterministic <- 0
+
+targetRunner <- function(experiment, scenario) {
+  exe <- Sys.getenv("DRDP_LS_EXE")
+  run_time <- Sys.getenv("DRDP_TUNE_TIME", "10")
+  args <- c(shQuote(experiment$instance), "--seed", experiment$seed, "--time", run_time,
+            irace::buildCommandLine(experiment$configuration, scenario$parameters$switches))
+  out <- suppressWarnings(system2(exe, args, stdout = TRUE, stderr = TRUE))
+  line <- tail(out[grepl('^\\{"instance"', out)], 1)
+  if (length(line) == 0) stop("drdp_ls produced no result: ", paste(out, collapse = " | "))
+  if (!grepl('"feasible":true', line, fixed = TRUE)) stop("drdp_ls returned an infeasible solution: ", line)
+  w <- as.numeric(sub('.*"weight":([0-9]+).*', "\\1", line))
+  list(cost = w, call = paste(exe, paste(args, collapse = " ")))
+}

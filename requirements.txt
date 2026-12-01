@@ -1,0 +1,4 @@
+# Python packages for the tools (versions used for the paper; Python 3.15)
+numpy>=2.0        # used: 2.5.4
+scipy>=1.11       # used: 1.18.1 (includes HiGHS, for tools/exact.py and tools/ilp_batch.py)
+matplotlib>=3.7   # used: 3.11.2 (figures of tools/analyze_formal.py)

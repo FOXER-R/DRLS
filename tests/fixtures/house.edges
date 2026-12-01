@@ -1,0 +1,8 @@
+# house graph as an edge list with non-contiguous ids 10,20,30,40,50
+10 20
+20 30
+30 40
+40 10
+50 10
+50 20
+30 30

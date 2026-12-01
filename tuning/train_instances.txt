@@ -1,0 +1,16 @@
+../instances/train/ba_m3_150000_train.mtx
+../instances/train/ba_m3_3000_train.mtx
+../instances/train/ba_m3_30000_train.mtx
+../instances/train/cl_150000_train.mtx
+../instances/train/cl_3000_train.mtx
+../instances/train/cl_30000_train.mtx
+../instances/train/fem3_3000_train.mtx
+../instances/train/fem3_30000_train.mtx
+../instances/train/grid_3000_train.mtx
+../instances/train/grid_30000_train.mtx
+../instances/train/rgg_150000_train.mtx
+../instances/train/rgg_3000_train.mtx
+../instances/train/rgg_30000_train.mtx
+../instances/train/trimesh_150000_train.mtx
+../instances/train/trimesh_3000_train.mtx
+../instances/train/trimesh_30000_train.mtx
