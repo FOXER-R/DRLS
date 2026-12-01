@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software or its data, please cite the paper given under preferred-citation."
+title: "DRLS: local search for the double Roman domination problem"
+type: software
+authors:
+  - family-names: Feng
+    given-names: Xinrui
+    affiliation: Guilin University of Electronic Technology
+    orcid: "https://orcid.org/0009-0006-3804-4043"
+repository-code: "https://github.com/FOXER-R/DRLS"
+license: MIT
+version: 1.0.0
+keywords:
+  - double Roman domination
+  - local search
+  - combinatorial optimization
+  - graph algorithms
+preferred-citation:
+  type: article
+  title: "An efficient local search for the double Roman domination problem with deficiency scoring and lossless-decrease tracking"
+  authors:
+    - family-names: Feng
+      given-names: Xinrui
+      affiliation: Guilin University of Electronic Technology
+      orcid: "https://orcid.org/0009-0006-3804-4043"
+  journal: Frontiers of Computer Science
+  year: 2026
+  status: submitted

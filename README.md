@@ -83,6 +83,24 @@ The experiments of the paper were run on a VMware virtual machine with 8 cores a
 memory on an Intel Core i9-14900 host, under Windows 11. All solutions were verified by the
 independent Python checker.
 
+## How to cite
+
+If you use DRLS, its code or its data, please cite the paper (the reference will be
+updated when it is published):
+
+```bibtex
+@article{Feng2026DRLS,
+  author  = {Xinrui Feng},
+  title   = {An efficient local search for the double {Roman} domination problem with
+             deficiency scoring and lossless-decrease tracking},
+  journal = {Frontiers of Computer Science},
+  year    = {2026},
+  note    = {Submitted}
+}
+```
+
+GitHub's "Cite this repository" button gives the same information from `CITATION.cff`.
+
 ## License
 
 The code and the result files in this repository are released under the MIT license
