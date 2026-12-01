@@ -1,0 +1,11 @@
+build/
+build_*/
+__pycache__/
+*.pyc
+# rebuilt by tools/prepare_instances.py
+instances/clean/
+instances/snap/
+instances/synth/
+instances/train/
+# unzipped from results/formal.zip
+results/formal/
