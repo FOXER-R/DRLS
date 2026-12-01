@@ -6,8 +6,8 @@ This repository contains the code, the instance-preparation scripts and the raw 
 the paper
 
 > Xinrui Feng. *An efficient local search for the double Roman domination problem with
-> deficiency scoring and lossless-decrease tracking.* Submitted to Frontiers of Computer
-> Science, 2026.
+> deficiency scoring and lossless-decrease tracking.* Manuscript submitted for publication,
+> 2026.
 
 A double Roman dominating function (DRDF) of a graph assigns 0, 1, 2 or 3 to every vertex so
 that each vertex of value 0 has a neighbour of value 3 or two neighbours of value 2, and
@@ -91,13 +91,12 @@ If you use DRLS, its code or its data, please cite the paper (the reference will
 updated when it is published):
 
 ```bibtex
-@article{Feng2026DRLS,
-  author  = {Xinrui Feng},
-  title   = {An efficient local search for the double {Roman} domination problem with
-             deficiency scoring and lossless-decrease tracking},
-  journal = {Frontiers of Computer Science},
-  year    = {2026},
-  note    = {Submitted}
+@unpublished{Feng2026DRLS,
+  author = {Xinrui Feng},
+  title  = {An efficient local search for the double {Roman} domination problem with
+            deficiency scoring and lossless-decrease tracking},
+  year   = {2026},
+  note   = {Manuscript submitted for publication}
 }
 ```
 
