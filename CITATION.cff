@@ -7,6 +7,7 @@ authors:
     given-names: Xinrui
     affiliation: Guilin University of Electronic Technology
     orcid: "https://orcid.org/0009-0006-3804-4043"
+doi: 10.5281/zenodo.24709347
 repository-code: "https://github.com/FOXER-R/DRLS"
 license: MIT
 version: 1.0.0

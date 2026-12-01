@@ -1,5 +1,7 @@
 # DRLS: local search for the double Roman domination problem
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24709347.svg)](https://doi.org/10.5281/zenodo.24709347)
+
 This repository contains the code, the instance-preparation scripts and the raw results of
 the paper
 
@@ -100,6 +102,9 @@ updated when it is published):
 ```
 
 GitHub's "Cite this repository" button gives the same information from `CITATION.cff`.
+Every release of this repository is archived on Zenodo; the DOI
+[10.5281/zenodo.24709347](https://doi.org/10.5281/zenodo.24709347) refers to all versions
+and always resolves to the latest one.
 
 ## License
 
